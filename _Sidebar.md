@@ -3,4 +3,5 @@
 ## content
   - [[Home]]
   - [Bash](bash)
+  - [GIT](gitconfig)
   - [TextMate](tmconfig)
