@@ -3,6 +3,7 @@
 ## content
   - [[Home]]
   - [Bash](bash)
+  - [TMUX](tmuxconfig)
   - [GIT](gitconfig)
   - [VIM](vimconfig)
   - [TextMate](tmconfig)
