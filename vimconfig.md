@@ -50,3 +50,6 @@ let g:multi_cursor_next_key='<C-a>'
 " Vundle plugin
 " Plugin 'terryma/vim-multiple-cursors'
 ```
+
+# commands
+[VIM Commands](https://github.com/labeldock/book/wiki/vim)
