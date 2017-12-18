@@ -4,4 +4,5 @@
   - [[Home]]
   - [Bash](bash)
   - [GIT](gitconfig)
+  - [VIM](vimconfig)
   - [TextMate](tmconfig)
