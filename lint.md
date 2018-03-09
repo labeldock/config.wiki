@@ -1,5 +1,5 @@
 # I like it
-
+```
 "rules"  : {
     "indent"           : ["error", 2, { "MemberExpression": 0, "VariableDeclarator": { "var": 2, "let": 2, "const": 3 } }],
     "linebreak-style"  : 0,
@@ -34,3 +34,4 @@
       }
     }]
   }
+```
