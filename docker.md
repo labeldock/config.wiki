@@ -5,7 +5,12 @@
 brew install docker
 brew install docker-machine
 ```
-### Run
+### Create muchine
 ```
 docker-machine create --driver virtualbox dev
+```
+
+## list
+```
+docker-machine ls
 ```
