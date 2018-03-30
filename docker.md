@@ -2,9 +2,9 @@
 
 ### Install
 ```
-brew install
-brew cask install virtualbox
-brew install boot2docker
+brew install docker
+brew install docker-machine
+
 ```
 ### Run
 ```
