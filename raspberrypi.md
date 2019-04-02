@@ -1,0 +1,2 @@
+- NOOBS로 설치
+- GUI에서 한글 선택시엔 sudo apt-get install fonts-unfonts-core 로 설치
