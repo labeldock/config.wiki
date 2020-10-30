@@ -16,7 +16,7 @@ pip 인스톨시 NewConnectionError 같은 것이 뜬다.
 
 #### 도커설정 
 
-- `/etc/docker/daemon.json`
+- `/etc/docker/daemon.json` 에 접근하거나 새로 만든다.
 ```
 {
   "dns": ["{ipv4를넣는다}", "8.8.8.8"]
