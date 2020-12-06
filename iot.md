@@ -1,3 +1,16 @@
+### 알아야할 규격
+
+#### MQTT
+TCP/IP 기반 publish/subscribe 메시징 전송 기술
+
+#### z-wave
+- 880 EU
+- 900 US
+- 920 KR
+
+#### zigbee
+- CC2531
+
 ### 도커에 USB 권한
 
 - docker run -t -i --device=/dev/ttyUSB0 ubuntu bash
