@@ -8,6 +8,6 @@
   - [VIM](vimconfig)
   - [TextMate](tmconfig)
   - [Docker](docker)
-  - [Docker HA](docker_ha)
+  - [IoT](ha)
   - [MariaDB](mariadb)
   - [Cert](cert)
