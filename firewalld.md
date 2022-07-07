@@ -22,6 +22,6 @@ firewall-cmd --permanent --remove-port=50000-65000/tcp
 
 ## 설정 후 적용
 ```
-sudo firewall-cmd --reload
+firewall-cmd --reload
 firewall-cmd --list-all
 ```
